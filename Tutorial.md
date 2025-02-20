@@ -6,7 +6,7 @@ You need to check 3 things:
 
 - **The description of the desire protein.**
 - **The number of proteins you need.** More proteins require more time.
-- **Sample temperature.** Lower temperatures result in more confident designs, while higher temperatures lead to a greater diversity of designed proteins.
+- **Sample temperature.** Lower temperatures result in more confident designs, while higher temperatures lead to a greater diversity of designed proteins. (default value: 0.5)
 
 ![image-20250220185540834](https://github.com/user-attachments/assets/f7cb9662-adda-41e3-b6c8-4b26becfbfde)
 
