@@ -18,20 +18,20 @@ Input the sequence and structure information of the protein. SaProt-T supports t
 
 > Warning: Ensure you mask some amino acids with “#”; otherwise, the designed result will match the input sequence exactly.
 
-### amino acid and foldseek 3Di sequence
+### Amino acid and foldseek 3Di sequence
 
 If you possess the Foldseek 3Di sequence, you can input the protein information as follows:
 
 ![image-20250220190018959](https://github.com/user-attachments/assets/09dea363-6ebb-44db-82fd-c5783e5ce75c)
 
 
-### .pdb/.cif file
+### Upload .pdb/.cif file
 
 For those with a .pdb or .cif file, specify the chain to extract and click "Upload .pdb/.cif." You then have the option to either "Mask all amino acids" or manually select specific ones for SaProt-T to redesign.
 
 ![image-20250220190559047](https://github.com/user-attachments/assets/73ca8b07-bd86-40ed-86c4-f42c5bf5807f)
 
-### search by ProTrek
+### Search by ProTrek
 
 If you only have descriptions of the desired protein, you can use ProTrek to search for and redesign proteins based on the structures found.
 
