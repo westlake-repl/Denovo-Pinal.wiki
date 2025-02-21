@@ -1,5 +1,7 @@
 # SaProt-T Tutorial 
 
+[Video Tutorial](https://www.youtube.com/watch?v=paS7WhpOw00)
+
 ## First
 
 Before start designing, please ensure the following three aspects are properly configured:
