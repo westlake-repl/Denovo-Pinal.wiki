@@ -1,6 +1,18 @@
-# SaProt-T Tutorial 
+# SaProt-T/SaProt-O Tutorial 
 
 [Video Tutorial](https://www.youtube.com/watch?v=paS7WhpOw00)
+
+## Key Differences Between SaProt-T and SaProt-O
+
+### SaProt-T(ext)
+
+Originally developed for the Pinal framework , SaProt-T specializes in **protein inverse folding**. This task involves predicting amino acid sequences conditioned on a given protein backbone structure and textual description. 
+
+### SaProt-O(mni)
+
+As the evolved iteration of SaProt-T, SaProt-O broadens capabilities through integrated multi-objective training. The model enables amino acid sequence prediction via text prompts, structural features, or their multimodal synthesis, while preserving functionality when either input modality is incomplete. Its architecture prioritizes adaptive interoperability with biological design pipelines, combining robust multimodal processing with error resilience to address real-world protein engineering demands.
+
+
 
 ## First
 
