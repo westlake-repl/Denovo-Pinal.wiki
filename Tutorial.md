@@ -10,7 +10,8 @@ Originally developed for the Pinal framework , SaProt-T specializes in **protein
 
 ### SaProt-O(mni)
 
-As the evolved iteration of SaProt-T, SaProt-O broadens capabilities through integrated multi-objective training. The model enables amino acid sequence prediction via text prompts, structural features, or their multimodal synthesis, while preserving functionality when either input modality is incomplete. Its architecture prioritizes adaptive interoperability with biological design pipelines, combining robust multimodal processing with error resilience to address real-world protein engineering demands.
+Compared to SaProt-T, SaProt-O enhances protein analysis through multi-objective training that adapts to incomplete biological data. The model predicts amino acid types under any input combination: raw sequences, foldseek 3Di tokens, text prompts, or multimodal integration. This flexibility aligns with real-world research workflows, providing biologists with a robust tool for both exploratory studies and hypothesis-driven investigations.
+
 
 
 
