@@ -6,14 +6,11 @@
 
 ### SaProt-T(ext)
 
-Originally developed for the Pinal framework , SaProt-T specializes in **protein inverse folding**. This task involves predicting amino acid sequences conditioned on a given protein backbone structure and textual description. 
+SaProt-T ​​was originally developed for the Pinal framework and is specifically designed for **protein reverse folding**. This model aims to predict the amino acid sequence given a protein backbone structure and text description.
 
 ### SaProt-O(mni)
 
-
-We explicitly train SaProt-O with varying input configurations that may include or exclude textual prompts and structural information. This adaptable training strategy enables the model to predict amino acid types under any input combination: raw sequences, foldseek 3Di tokens, text prompts, or multimodal integration. Such flexibility aligns with real-world research workflows, providing biologists with a robust tool for both exploratory studies and hypothesis-driven investigations.
-
-
+We explicitly train SaProt-O using varying input configurations, which may include or exclude textual prompts and structural information. This training strategy enables the model to predict amino acid types regardless of the input combination—be it partial raw amino acid sequences, partial Foldseek 3Di token sequences, with or without text prompts, or any multimodal integration. Such flexibility is well-aligned with real-world research workflows for various protein (re)design requirement.
 
 
 ## First
