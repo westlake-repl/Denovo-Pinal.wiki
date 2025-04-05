@@ -4,6 +4,8 @@
 
 ## Key Differences Between SaProt-T and SaProt-O
 
+> **Note:** SaProt-T and SaProt-O were trained with maximum sequence lengths of 1024 and 1536, respectively. The models can handle longer sequences during inference, but the practical length limit depends on available GPU memory.
+
 ### SaProt-T(ext)
 
 SaProt-T ​​was originally developed for the Pinal framework and is specifically designed for **protein reverse folding**. This model aims to predict the amino acid sequence given a protein backbone structure and text description.
