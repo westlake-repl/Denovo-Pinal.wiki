@@ -4,7 +4,7 @@
 
 ## Key Differences Between SaProt-T and SaProt-O
 
-> **Note:** SaProt-T and SaProt-O were trained with maximum sequence lengths of 1024 and 1536, respectively. The models can handle longer sequences during inference, but the practical length limit depends on available GPU memory.
+> **Note:** SaProt-T and SaProt-O were trained with maximum sequence lengths of 1024 and 1536, respectively. However, theoretically, the models can handle longer sequences during inference.
 
 ### SaProt-T(ext)
 
