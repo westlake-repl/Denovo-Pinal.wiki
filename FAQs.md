@@ -24,7 +24,7 @@ If you want to start from an existing protein and redesign/edit or mutate specif
 
 Both models enable conditional sequence design, integrating multiple inputs to guide the generation process: the protein's 3D structure, a partial sequence, and a descriptive text prompt.
 
-For detailed usage instructions, please refer to the [SaProt-T/O Tutorial](https://github.com/westlake-repl/Denovo-Pinal/wiki/Tutorial)(https://github.com/westlake-repl/Denovo-Pinal/wiki/Tutorial).
+For detailed usage instructions, please refer to the [SaProt-T/O Tutorial](https://github.com/westlake-repl/Denovo-Pinal/wiki/Tutorial).
 
 ## Q3: I have designed several proteins using Pinal. How should I select which ones to validate experimentally?
 
