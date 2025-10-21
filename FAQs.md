@@ -20,7 +20,7 @@ As a critical ethical and safety measure, all data related to viral proteins was
 
 ## Q2: I want to start from an existing protein and re-design it. How can I do that?
 
-If you want to start from an existing protein and redesign/edit or mutate specific positions with or without a given textual description, you just need to use our SaProt-T or SaProt-O, the module originally developed for the second stage modeling in Pinal.
+If you want to start from an existing protein and redesign/edit or mutate specific positions with or without a given textual description, you just need to use our SaProt-T/O (the service link is on the Pinal interface), the module originally developed for the second stage modeling in Pinal.
 
 Both models enable conditional sequence design, integrating multiple inputs to guide the generation process: the protein's 3D structure, a partial sequence, and a descriptive text prompt.
 
@@ -28,7 +28,7 @@ For detailed usage instructions, please refer to the [SaProt-T/O Tutorial](https
 
 ## Q3: I have designed several proteins using Pinal. How should I select which ones to validate experimentally?
 
-After generating candidate proteins with Pinal, we recommend a two-step filtering strategy combining structure confidence and functional relevance:
+After generating candidate proteins with Pinal, we recommend a filtering strategy combining both structure confidence and functional relevance:
 
 1. Assess structural feasibility with AlphaFold.
 2. Evaluate functional consistency using the [ProTrek Score](http://search-protrek.com/).
