@@ -37,13 +37,9 @@ In our work, we simply used thresholds of pLDDT > 80, PAE < 7, and ProTrek Score
 
 When applying these filters, please consider two important points:
 
-1. Regarding pLDDT: Empirically, Pinal's designs have higher pLDDT scores than the AlphaFoldDB average. However, a lower pLDDT score does not automatically mean a design is poor, as AlphaFold can fail to predict certain structures correctly (e.g., due to a missing MSA). While we have not experimentally tested these lower-confidence designs, it is possible they fold correctly. We realized that even if Pinal could design such a protein, low pLDDT scores would often prevent researchers from performing this kind of wet-lab validation.
+1. Regarding pLDDT: Empirically, Pinal's designs have higher pLDDT scores than the AlphaFoldDB average. However, a lower pLDDT score does not automatically mean a design is poor, as AlphaFold can fail to predict certain structures correctly (e.g., due to a missing MSA) (Note that there are tens of millions of real protein structures predicted in the AlphaFold DB with pLDDTs less than 70). While we have not experimentally tested these lower-confidence designs, it is possible they fold correctly. We realized that even if Pinal could design such a protein, low pLDDT scores would often prevent researchers from performing this kind of wet-lab validation.
 
-2. Regarding ProTrek Score:  The ProTrek score displayed in the Pinal interface is a preliminary estimate of the relevance between your designed sequence and the input text prompt. While a high score indicates strong relevance, a lower score (e.g., 8-12) does not necessarily mean the design is a poor functional match.
-
-For a more definitive assessment, we strongly advise analyzing your designed sequence with the official [ProTrek Score](http://search-protrek.com/)]  online service.  This service performs a more comprehensive and detailed functional analysis and may reveal a high score for your intended function, confirming its relevance.
-
-As an alternative, [Evolla](http://www.chat-protein.com/) can also be used for function prediction; it is a powerful tool, though it may have a longer processing time.
+2. Regarding ProTrek Score:  The ProTrek score displayed in the Pinal interface is a preliminary estimate of the relevance between your designed sequence and the input text prompt. While a high score indicates strong relevance, a lower score (e.g., 8-12) does not necessarily mean the design is a poor functional match. For a more definitive assessment, we strongly advise analyzing your designed sequence with the official [ProTrek Score](http://search-protrek.com/) online service.  This service performs a more comprehensive and detailed functional analysis and may reveal a high score for your intended function, confirming its relevance. As an alternative, [Evolla](http://www.chat-protein.com/) can also be used for function prediction; it is a powerful tool, though it may have a longer processing time.
 
 
  
