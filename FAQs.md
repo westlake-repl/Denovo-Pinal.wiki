@@ -43,7 +43,7 @@ When applying these filters, please consider two important points:
 
 For a more definitive assessment, we strongly advise analyzing your designed sequence with the official [[ProTrek Score](http://search-protrek.com/)](http://search-protrek.com/)  online service.  This service performs a more comprehensive and detailed functional analysis and may reveal a high score for your intended function, confirming its relevance.
 
-As an alternative, [[Evolla](http://www.chat-protein.com/)](http://www.chat-protein.com/)can also be used for function prediction; it is a powerful tool, though it may have a longer processing time.
+As an alternative, [Evolla](http://www.chat-protein.com/) can also be used for function prediction; it is a powerful tool, though it may have a longer processing time.
 
 
  
