@@ -31,7 +31,7 @@ For detailed usage instructions, please refer to the [[SaProt-T/O Tutorial](http
 After generating candidate proteins with Pinal, we recommend a two-step filtering strategy combining structure confidence and functional relevance:
 
 1. Assess structural feasibility with AlphaFold.
-2. Evaluate functional consistency using the [[ProTrek Score](http://search-protrek.com/)](http://search-protrek.com/).
+2. Evaluate functional consistency using the [ProTrek Score](http://search-protrek.com/).
 
 In our work, we simply used thresholds of pLDDT > 80, PAE < 7, and ProTrek Score > 15 to select high-confidence, functionally relevant candidates for experimental validation.
 
@@ -41,7 +41,7 @@ When applying these filters, please consider two important points:
 
 2. Regarding ProTrek Score:  The ProTrek score displayed in the Pinal interface is a preliminary estimate of the relevance between your designed sequence and the input text prompt. While a high score indicates strong relevance, a lower score (e.g., 8-12) does not necessarily mean the design is a poor functional match.
 
-For a more definitive assessment, we strongly advise analyzing your designed sequence with the official [[ProTrek Score](http://search-protrek.com/)](http://search-protrek.com/)  online service.  This service performs a more comprehensive and detailed functional analysis and may reveal a high score for your intended function, confirming its relevance.
+For a more definitive assessment, we strongly advise analyzing your designed sequence with the official [ProTrek Score](http://search-protrek.com/)]  online service.  This service performs a more comprehensive and detailed functional analysis and may reveal a high score for your intended function, confirming its relevance.
 
 As an alternative, [Evolla](http://www.chat-protein.com/) can also be used for function prediction; it is a powerful tool, though it may have a longer processing time.
 
