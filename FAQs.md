@@ -20,7 +20,7 @@ As a critical ethical and safety measure, all data related to viral proteins was
 
 ## Q2: I want to start from an existing protein and re-design it. How can I do that?
 
-If you want to start from an existing protein and redesign/edit or mutate specific positions with or without a given textual description, you just need to use our SaProt-T/O (the service link is on the Pinal interface), the module originally developed for the second stage modeling in Pinal.
+If you want to start from an existing protein and redesign/edit or mutate specific positions with or without a given textual description, you just need to use our SaProt-T/O (the service link is on the Pinal interface), the module specifically developed for the second stage modeling in Pinal.
 
 Both models enable conditional sequence design, integrating multiple inputs to guide the generation process: the protein's 3D structure, a partial sequence, and a descriptive text prompt.
 
