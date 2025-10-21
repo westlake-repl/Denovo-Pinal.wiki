@@ -18,13 +18,11 @@ Pinal's training data links protein structures to their functional descriptions 
 
 As a critical ethical and safety measure, all data related to viral proteins was intentionally excluded from Pinal's training set. This design choice ensures the model has no knowledge of viral structures or functions. Therefore, Pinal cannot be used to design or generate active viral proteins or their components.
 
-## Q2: I want to condition on a specific protein and language description. How can I do that?
+## Q2: I want to start from an existing protein and re-design it. How can I do that?
 
-Pinal is mainly designed for *de novo* generation—creating new proteins purely from text prompts.
- If you instead want to start from an existing protein and redesign or mutate specific positions under a given textual description, you should use SaProt-T or SaProt-O.
+If you want to start from an existing protein and redesign/edit or mutate specific positions with or without a given textual description, you just need to use our SaProt-T or SaProt-O, the module originally developed for the second stage modeling in Pinal.
 
-Both models support conditional sequence design based on structural and textual inputs.
- Simply provide a protein structure (or sequence) as the base and specify which residues to redesign; the model will generate new variants consistent with the input protein’s context and the desired functional intent.
+Both models enable conditional sequence design, integrating multiple inputs to guide the generation process: the protein's 3D structure, a partial sequence, and a descriptive text prompt.
 
 For detailed usage instructions, please refer to the [[SaProt-T/O Tutorial](https://github.com/westlake-repl/Denovo-Pinal/wiki/Tutorial)](https://github.com/westlake-repl/Denovo-Pinal/wiki/Tutorial).
 
