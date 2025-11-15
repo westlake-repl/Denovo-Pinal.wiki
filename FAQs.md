@@ -30,7 +30,7 @@ For detailed usage instructions, please refer to the [SaProt-T/O Tutorial](https
 
 After generating candidate proteins with Pinal, we recommend a filtering strategy:
 
-1. Assess structural feasibility with AlphaFold.
+1. Assess structural feasibility with [AlphaFold pLDDT] (https://alphafoldserver.com/).
 2. Assess functional consistency using the [ProTrek Score](http://search-protrek.com/).
 
 <!--In our work, we simply used thresholds of pLDDT > 80, PAE < 7, and ProTrek Score > 15 to select high-confidence, functionally relevant candidates for experimental validation.-->
