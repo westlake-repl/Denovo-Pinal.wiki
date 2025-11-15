@@ -28,7 +28,7 @@ For detailed usage instructions, please refer to the [SaProt-T/O Tutorial](https
 
 ## Q3: I have designed several proteins using Pinal. How should I select which ones to validate experimentally?
 
-After generating candidate proteins with Pinal, we recommend a filtering strategy:
+After generating candidate proteins with Pinal, one may apply a filtering strategy:
 
 1. Assess structural feasibility with [AlphaFold pLDDT] (https://alphafoldserver.com/).
 2. Assess functional consistency using the [ProTrek Score](http://search-protrek.com/).
