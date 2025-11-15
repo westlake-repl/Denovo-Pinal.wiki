@@ -28,18 +28,18 @@ For detailed usage instructions, please refer to the [SaProt-T/O Tutorial](https
 
 ## Q3: I have designed several proteins using Pinal. How should I select which ones to validate experimentally?
 
-After generating candidate proteins with Pinal, we recommend a filtering strategy combining both structure confidence and functional relevance:
+After generating candidate proteins with Pinal, we recommend a filtering strategy:
 
 1. Assess structural feasibility with AlphaFold.
-2. Evaluate functional consistency using the [ProTrek Score](http://search-protrek.com/).
+2. Assess functional consistency using the [ProTrek Score](http://search-protrek.com/).
 
-In our work, we simply used thresholds of pLDDT > 80, PAE < 7, and ProTrek Score > 15 to select high-confidence, functionally relevant candidates for experimental validation.
+<!--In our work, we simply used thresholds of pLDDT > 80, PAE < 7, and ProTrek Score > 15 to select high-confidence, functionally relevant candidates for experimental validation.-->
 
-When applying these filters, please consider two important points:
+When applying the filtering strategy, please consider two important points:
 
-1. Regarding pLDDT: Empirically, Pinal's designs have higher pLDDT scores than the AlphaFoldDB average. However, a lower pLDDT score does not automatically mean a design is poor, as AlphaFold can fail to predict certain structures correctly (note that there are tens of millions of real protein structures predicted in the AlphaFoldDB with pLDDTs less than 70). While we have not experimentally tested these lower-confidence designs, it is possible they fold correctly. We realized that even if Pinal could design such a protein, low pLDDT scores would often prevent researchers from performing this kind of wet-lab validation.
+1. Regarding AlphaFold pLDDT: Empirically, many proteins designed by Pinal have pLDDT scores higher than the average in the AlphaFold database. A lower pLDDT score does not necessarily indicate a poor design, as AlphaFold may not correctly predict certain structures (the AlphaFold database contains tens of millions of real protein structures with predicted pLDDT values ​​below 70).While we have not yet experimentally validated these lower-confidence designs, they have the potential to fold correctly. We also recognize that even if Pinal can design such proteins, a low pLDDT score often hinders researchers from conducting such wet-lab validation.
 
-2. Regarding ProTrek Score:  The ProTrek score displayed in the Pinal interface is a preliminary estimate of the relevance between your designed sequence and the input text prompt. While a high score indicates strong relevance, a lower score (e.g., 8-12) does not necessarily mean the design is a poor functional match. For a more definitive assessment, we strongly advise analyzing your designed sequence with the official [ProTrek Score](http://search-protrek.com/) online service.  This service performs a more comprehensive and detailed functional analysis and may reveal a high score for your intended function, confirming its relevance. As an alternative, [Evolla](http://www.chat-protein.com/) can also be used for function prediction; it is a powerful tool, though it may have a longer processing time.
+2. Regarding ProTrek Score:  The ProTrek score displayed in the Pinal interface is a preliminary estimate of the relevance between your designed sequence and the input text prompt. While a high score (>15) indicates strong relevance, a lower score (e.g., 8-12) does not necessarily mean the design is a poor functional match. For a more definitive assessment, we advise analyzing your designed sequence with the official [ProTrek](http://search-protrek.com/) online service. This service can predict many possible functions of the proteins you design, and is more reliable than similarity scoring.  As an alternative, [Evolla](http://www.chat-protein.com/) can also be used for function prediction; it is a powerful tool, though it may have a longer processing time.
 
 
  
