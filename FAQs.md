@@ -6,9 +6,9 @@ Pinal is a powerful tool for text-guided protein design, but it's important to u
 
 Pinal learns from text descriptions (e.g., "*Capable of degrading the plastic poly(ethylene terephthalate)*") and static 3D structures. This data is mostly qualitative and lacks precise, numerical information. As a result, Pinal may not perform fine-grained quantitative design when facing prompts such as *“Design a fluorescent protein with a specific emission wavelength (e.g., exactly 509 nm)”*, *“Achieve a precise catalytic rate for an enzyme (e.g., kₐₜ = 500 s⁻¹)”*, or *“Set an exact thermostability target (e.g., a melting temperature of 85 °C)”*. Similarly, dynamic processes like allosteric regulation or conformational changes are not explicitly modeled.
 
-- **Designs Single-Chain Proteins Only; No Multi-Protein Complexes**
+<!--- **Designs Single-Chain Proteins Only; No Multi-Protein Complexes**
 
-Pinal was trained on the AlphaFoldDB, which primarily contains individual protein chains. The model, therefore, does not understand the principles of protein-protein interactions. This means Pinal is not suitable for designing: "*Protein-protein interfaces*", "*Multi-subunit assemblies (e.g., dimers, tetramers)*", "*Large molecular machines or signaling complexes that require interactions between multiple proteins" .
+Pinal was trained on the AlphaFoldDB, which primarily contains individual protein chains. The model, therefore, does not understand the principles of protein-protein interactions. This means Pinal is not suitable for designing: "*Protein-protein interfaces*", "*Multi-subunit assemblies (e.g., dimers, tetramers)*", "*Large molecular machines or signaling complexes that require interactions between multiple proteins" .-->
 
 - **Function-Driven, Not Structure-Driven Design**
 
